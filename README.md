@@ -1,5 +1,7 @@
 # Room Capture
 
+**Room Capture has moved: [R167/house-catalog](https://github.com/R167/house-catalog/tree/main/app), in the folder `app`**, with its whole history, together with the skill for Claude Code and the Home Assistant integration. This repository is kept for reading and gets no more changes.
+
 An iPhone app that records a room while you walk through it and talk. It saves photos, depth, video, the camera's path, a mesh of the surfaces and what you say, and ties each thing you point at to its exact place. Claude Code turns a capture into a measured model of the house and a list of what is in it.
 
 It needs an iPhone Pro with LiDAR and iOS 26 or later.
